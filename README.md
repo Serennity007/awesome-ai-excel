@@ -11,6 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-lightgrey?style=flat-square)
 ![Entries](https://img.shields.io/badge/entries-51-blueviolet?style=flat-square)
+[![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-excel/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-excel/actions/workflows/link-check.yml)
 
 This list is for finance, operations, analysts, students and small-team owners who live in spreadsheets but do not write code. It answers a boring question honestly: when you are stuck on a formula, a messy CSV or a monthly report, which AI tool actually helps, what does it cost, and does it open? Every entry was opened on 2026-12-12 — dead links and renamed products were removed or relabelled. It is not a link dump: each row tells you the form it takes (add-in, web app, library), the free tier, and whether it is open source.
 
@@ -159,6 +160,8 @@ Chinese products with AI baked in — useful if your team, templates and support
 - **Reachable does not mean good or safe.** A 200 only proves the page loads. Read the tool's privacy policy, check whether your data is used for training, and test on a copy before trusting it with real numbers.
 - Free-tier labels: `free` = a real free plan or tier; `limited` = free trial or capped allowance; `paid` = paid only; `unknown` = not stated on the official page we checked.
 - No payment, affiliate link, sponsored placement or ranking was accepted. Products are ordered by workflow, not by who paid.
+
+- **This page re-checks itself.** The [`link-check`](.github/workflows/link-check.yml) GitHub Action re-requests every link here every Monday and on README changes; a red run means a link died and is queued for repair.
 
 ## Traps worth knowing
 

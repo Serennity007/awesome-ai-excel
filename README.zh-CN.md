@@ -11,6 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
 ![Updated](https://img.shields.io/badge/updated-2026--12--12-lightgrey?style=flat-square)
 ![Entries](https://img.shields.io/badge/entries-51-blueviolet?style=flat-square)
+[![link check](https://img.shields.io/github/actions/workflow/status/Serennity007/awesome-ai-excel/link-check.yml?style=flat-square&label=link-check)](https://github.com/Serennity007/awesome-ai-excel/actions/workflows/link-check.yml)
 
 这份清单写给财务、运营、分析师、学生和小团队老板——每天在表格里干活，但不想学编程的人。它只回答一个很实际的问题：公式卡住、CSV 一团乱、月底报表做不完的时候，哪个 AI 工具真能帮上忙，要不要钱，现在还能不能打开。2026-12-12 逐条打开核对，失效的删掉，改了名的标注清楚。它不是链接堆：每一条都写了形态（插件 / 网页 / 客户端 / 代码库）、免费档位，开源项目标明 OSS。
 
@@ -159,6 +160,8 @@ AI 是产品本身的一部分，不是后装插件。
 - **能打开不等于好用、更不等于安全。** 200 只说明页面能加载。用之前读隐私政策，确认数据会不会被拿去训练，先在副本上试，别直接上真实数字。
 - 免费档位含义：`free` 有真正的免费套餐；`limited` 免费试用或额度受限；`paid` 只能付费；`unknown` 官方页面没写明。
 - 不收钱、不带返利链接、没有付费收录。条目按工作流排序，不按谁给钱。
+
+- **本页会自检。** [`link-check`](.github/workflows/link-check.yml) GitHub Action 每周一和 README 变更时重新请求所有链接；变红说明有链接失效、等待修复。
 
 ## 避坑
 
