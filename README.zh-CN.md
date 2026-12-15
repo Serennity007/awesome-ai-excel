@@ -92,6 +92,7 @@ AI 是产品本身的一部分，不是后装插件。
 | [Powerdrill Bloom](https://powerdrill.ai/) | AI agent 分析上传的数据，并能跨会话记住上下文。 | free | 网页 |
 | [Bricks](https://www.thebricks.com/) | 一句提示把 CSV/Excel 变成仪表盘和报告。 | free | 网页 |
 | [RowSpeak（原 Excelmatic）](https://rowspeak.ai/) | 上传工作簿，用大白话提问，拿到清洗后的数据、仪表盘和报告。 | limited | 网页 |
+| [Orkas · OSS](https://github.com/Orkas-AI/Orkas) | 在桌面工作区分析选定的 Excel 工作簿，将发现整理成书面报告。 | limited | 桌面客户端 |
 
 ## 4. 公式、清洗与数据准备
 

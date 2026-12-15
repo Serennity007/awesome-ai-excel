@@ -92,6 +92,7 @@ Upload a file or connect a source, then chat with it instead of building formula
 | [Powerdrill Bloom](https://powerdrill.ai/) | Workspace where AI agents analyze uploaded data and remember context across sessions. | free | Web app |
 | [Bricks](https://www.thebricks.com/) | Turns CSV or Excel files into dashboards and reports from a prompt. | free | Web app |
 | [RowSpeak (formerly Excelmatic)](https://rowspeak.ai/) | Upload a workbook, ask in plain English, get cleaned data, dashboards and reports. | limited | Web app |
+| [Orkas · OSS](https://github.com/Orkas-AI/Orkas) | Analyzes a selected Excel workbook in a desktop workspace and turns the findings into a written report. | limited | Desktop |
 
 ## 4. Formulas, cleaning & data prep
 
